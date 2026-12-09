@@ -16,3 +16,9 @@ java -cp out AplicacaoGestorTarefas
 ```
 
 A pasta `out/` é gerada pela compilação e não é versionada.
+
+## Funcionalidades2
+
+- Cadastro de responsáveis
+- Cadastro de tarefas comuns e urgentes
+- Busca de tarefa por código
