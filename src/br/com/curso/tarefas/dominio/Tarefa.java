@@ -16,6 +16,14 @@ public class Tarefa {
     private int horasRealizadas; /* horasRealizadas quantidade de horas já registradas */
     private boolean emAndamento; /* emAndamento indica se a tarefa foi iniciada */
 
+    public boolean possuiResponsavel(String matricula) {
+    return responsavel.obterMatricula().equals(matricula);}
+
+    public boolean estaPendente() {
+    return !emAndamento && !concluida;
+    
+}
+
     public void cadastrar(
             String codigo,
             String titulo,
@@ -123,6 +131,14 @@ public class Tarefa {
         } else {
             return "PENDENTE";
         }
+    }
+
+    public int calcularPrioridade() {
+        throw new UnsupportedOperationException("Unimplemented method 'calcularPrioridade'");
+    }
+
+    public String obterTipo() {
+        throw new UnsupportedOperationException("Unimplemented method 'obterTipo'");
     }
 
 }
