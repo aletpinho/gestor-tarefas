@@ -1,6 +1,7 @@
 # Gestor de Tarefas
 
 Projeto do curso de Java: cadastro e acompanhamento de tarefas por linha de comando.
+Descrição: Gestor de tarefas em Java para praticar Git.
 
 ## Funcionalidades
 
