@@ -2,6 +2,7 @@
 import java.math.BigDecimal;
 import java.time.LocalDate;
 
+import dominio.GestorTarefas;
 import dominio.Responsavel;
 import dominio.Tarefa;
 
@@ -152,7 +153,7 @@ public class AplicacaoGestorTarefas {
                         + " - "
                         + tarefaValidarAplicacao.obterSituacao());
 
-        /* Tarefa tarefaAnalisarDocumentoReceita = new Tarefa(); */ 
+        /* Tarefa tarefaAnalisarDocumentoReceita = new Tarefa(); */
         /* Tarefa tarefaAnalisarAlteracoesCac = new Tarefa(); */
         /* Tarefa tarefaImplementarTestarCac = new Tarefa(); */
 
@@ -175,6 +176,6 @@ public class AplicacaoGestorTarefas {
         System.out.println("- tarefa: Implementar e Testar alterações");
         System.out.println();
         System.out.println("As três tarefas são objetos distintos da classe Tarefa.");
-
+        
     }
 }

@@ -42,6 +42,7 @@ public class GestorTarefas {
         return maiorPrioridade;
     }
 
+
     public void iniciarTarefasPendentes() {
         for (Tarefa tarefa : tarefas) {
             if (tarefa.estaPendente()) {
@@ -50,13 +51,28 @@ public class GestorTarefas {
         }
     }
 
+    public int contarPendentes() {
+        int quantidade = 0;
+
+        for (Tarefa tarefa : tarefas) {
+            if (tarefa.estaPendente()) {
+                quantidade++;
+            }
+        }
+
+        return quantidade;
+    }
+    
     public void exibirTarefasDoResponsavel(String matricula) {
         for (Tarefa tarefa : tarefas) {
             if (tarefa.possuiResponsavel(matricula)) {
                 System.out.println(tarefa.obterTitulo());
             }
         }
+
+        
     }
+
 
     public void exibirResumo() {
         for (Tarefa tarefa : tarefas) {
