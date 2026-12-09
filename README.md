@@ -26,3 +26,9 @@ A pasta `out/` é gerada pela compilação e não é versionada.
 ## Autoria
 
 Projeto didático mantido por ALESSANDER PINHO.
+
+
+## Próximos passos
+
+- Contar tarefas por situação
+- Listar tarefas por responsável
