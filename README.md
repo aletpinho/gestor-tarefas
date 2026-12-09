@@ -2,6 +2,9 @@
 
 Projeto do curso de Java: cadastro e acompanhamento de tarefas por linha de comando.
 Descrição: Gestor de tarefas em Java para praticar Git.
+Descrição: Vale a Branch main
+Descrição: Gestor de tarefas em Java para praticar Git - Tentativa 2 - Alterado o README no Main.
+Descrição: Gestor de tarefas urgentes e comuns, desenvolvido em Java.
 
 ## Funcionalidades
 
